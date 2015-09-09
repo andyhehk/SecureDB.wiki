@@ -1,10 +1,10 @@
 In the current implementation, SDB is a proxy running at the client side, which is responsible for 
 * encrypting sensitive data;
 * uploading data to the service provider;
-* rewriting the original queries by substituting those operations involving sensitive columns with a set of UDFs provided by SDB
-* sending the rewritten query to service provider
-* retrieving the encrypted query result
-* decrypting the encrypted result and returning to users     
+* rewriting the original queries by substituting those operations involving sensitive columns for a set of UDFs provided by SDB;
+* sending the rewritten query to service provider;
+* retrieving the encrypted query result;
+* decrypting the encrypted result and returning to users.     
 
 ## Prequisite
 
