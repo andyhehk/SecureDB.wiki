@@ -8,10 +8,10 @@ In the current implementation, SDB is a proxy running at the client side, which 
 
 ## Prequisite
 
-The current version of SDB only support Hive on Spark, their 
+The current version of SDB only support Hive on Spark. Therefore, user need to configure Hive, HDFS and Spark at the server side.  
 
 SDB requires:
-* JDK 1.8 is required.
+* JDK 1.8
 * Hive 1.2.1 (other versions are not tested)
 * Spark 1.4.1 (other versions are not tested)
 * Maven 3
@@ -20,7 +20,7 @@ To build SDB from source, execute the the command,
     
     mvn package -DskipTests
 
-Some test may fail, so just skip them is fine.
+Some test may fail, so just skipping them is fine.
 
 ## Configuration
 You can tailor the specification to meet you special need by modifying the file
