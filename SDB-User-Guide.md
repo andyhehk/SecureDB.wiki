@@ -17,11 +17,11 @@ SDB requires:
 * Hadoop 2.4 (other version are not tested)
 * Maven 3
 
-To build SDB from source, execute the the command,
+To build SDB from source, execute the following command,
     
     mvn package -DskipTests
 
-Some test may fail, so just skipping them is fine.
+Some tests may fail, so just skipping them is fine.
 
 ## Configuration
 You can configure the properties of the SDB proxy by
