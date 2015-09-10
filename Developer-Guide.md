@@ -3,8 +3,8 @@ Get the latest version of SDB.
 
     $ git clone https://github.com/andyhehk/SecureDB
 
-## Eclipse
-We use a combination of vim and Idea to develop SDB. It is often handy to use IDEA when you need to cross-reference a lot to understand the code or to run the debugger. 
+## IDEA
+We use a combination of vim and IDEA to develop SDB. It is often handy to use IDEA when you need to cross-reference a lot to understand the code or to run the debugger. 
 
 1. Download IDEA (IDEA IDE for Java Developers) from https://www.jetbrains.com/idea/
 
