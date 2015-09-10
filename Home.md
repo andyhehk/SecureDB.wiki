@@ -8,7 +8,7 @@ Therefore, we develop a new secure processing system named SDB, which can proces
 ## User Documentation
 There is a small corpus of helpful documents on SDB. 
 
-* [Slides for SDB]
+* [Slides for SDB](http://www4.comp.polyu.edu.hk/~cszahe/publications/sdb-sigmod.pptx)
 * [Paper describes our main idea](http://www.cs.hku.hk/research/techreps/document/TR-2014-03.pdf) 
 * [Paper briefly talks about our system implementation](http://www.vldb.org/pvldb/vol8/p1876-he.pdf) 
 * [[SDB User Guide]] A tutorial talks about how to use SDB.
