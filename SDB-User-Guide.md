@@ -8,7 +8,7 @@ In the current implementation, SDB is a proxy running at the client side, which 
 
 ## Prequisite
 
-The current version of SDB only support Hive on Spark. Therefore, users need to configure Hive, HDFS and Spark at the server side.  To configure Hive on Spark, one can follow this [[link]](https://cwiki.apache.org/confluence/display/Hive/Hive+on+Spark%3A+Getting+Started).
+The current version of SDB only support Hive on Spark. Therefore, users need to configure Hive, HDFS and Spark at the server side.  To configure Hive on Spark, one can follow this [link](https://cwiki.apache.org/confluence/display/Hive/Hive+on+Spark%3A+Getting+Started).
 
 SDB requires:
 * JDK 1.8
