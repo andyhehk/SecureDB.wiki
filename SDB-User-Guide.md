@@ -62,6 +62,7 @@ Also the username, password, and database name
         <value>default</value>
     </property>
 
+Besides, after you have built the project, you need to copy the sdb-udfs-hive*jar to the home directory of the server. The reason are that, (i) SDB needs to add it to the hiveserver2 when it starts, and (ii) hiveserver2 needs the jar is either in the same machine with it or in HDFS. In the future, we will make it more handy.   
 
 ## Run SDB
 After finish all the setup above, you can now run the SDB proxy. Just run the following command in the root directory of SDB.
