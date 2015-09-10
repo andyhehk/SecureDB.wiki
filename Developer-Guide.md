@@ -1,5 +1,5 @@
 ## Setup
-Get the latest version of BigFrame.
+Get the latest version of SDB.
 
     $ git clone https://github.com/andyhehk/SecureDB
 
