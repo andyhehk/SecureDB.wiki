@@ -47,7 +47,7 @@ For example, you need to specify the jdbc url of the server like this
 
 Also the username, password, and database name
 
-   <property>
+    <property>
         <name>edu.hku.sdb.conf.database.username</name>
         <value>andy</value>
     </property>
