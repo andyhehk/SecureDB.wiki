@@ -36,7 +36,7 @@ Currently, it can only use Embedded Derby as the metastore.
 
 All server related properties are specified by
 
-    conf/sdb-server..xml
+    conf/sdb-server.xml
 
 For example, you need to specify the jdbc url of the server like this
 
