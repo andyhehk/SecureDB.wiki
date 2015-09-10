@@ -11,7 +11,7 @@ There is a small corpus of helpful documents on SDB.
 * [Slides for SDB]
 * [Paper describes our main idea](http://www.cs.hku.hk/research/techreps/document/TR-2014-03.pdf) 
 * [Paper briefly talks about our system implementation](http://www.vldb.org/pvldb/vol8/p1876-he.pdf) 
-* [[BigFrame User Guide]] A tutorial talks about how to use BigFrame.
+* [[SDB User Guide]] A tutorial talks about how to use SDB.
 
 ## Developer Documentation
 For people who are interested in contributing:
