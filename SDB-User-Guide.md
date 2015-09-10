@@ -14,6 +14,7 @@ SDB requires:
 * JDK 1.8
 * Hive 1.2.1 (other versions are not tested)
 * Spark 1.4.1 (other versions are not tested)
+* Hadoop 2.4 (other version are not tested)
 * Maven 3
 
 To build SDB from source, execute the the command,
@@ -33,18 +34,43 @@ You can configure the metastore for SDB by
 
 Currently, it can only use Embedded Derby as the metastore.
 
-All server related properties are specifies by
+All server related properties are specified by
 
     conf/sdb-server..xml
 
+For example, you need to specify the jdbc url of the server like this
+
+    <property>
+        <name>edu.hku.sdb.conf.jdbc.url</name>
+        <value>jdbc:hive2://andy-server:10000</value>
+    </property>
+
+Also the username, password, and database name
+
+   <property>
+        <name>edu.hku.sdb.conf.database.username</name>
+        <value>andy</value>
+    </property>
+
+    <property>
+        <name>edu.hku.sdb.conf.database.password</name>
+        <value></value>
+    </property>
+
+    <property>
+        <name>edu.hku.sdb.conf.database.name</name>
+        <value>default</value>
+    </property>
+
+
 ## Run SDB
-After finish all the setup above, you can now run the SDB proxy. Just run the following command in the root directory of SDB
+After finish all the setup above, you can now run the SDB proxy. Just run the following command in the root directory of SDB.
 
     /bin/start-proxy.sh
 
-Then, it will start the proxy and listen on any connection to it.
+Then, it will start the proxy and listen on connections.
 
-## Connecting to SDB yourself
+## Connecting to SDB in your program
 SDB provide a set of JDBC-like api to let other programs connect to it. Just import the sdb-connector-*.jar into you java program.
 
 We also provide a simple web client that let you try the SDB system. To start the web client, simply run the following command at the webclient directory  
