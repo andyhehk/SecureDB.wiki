@@ -8,13 +8,14 @@ In the current implementation, SDB is a proxy running at the client side, which 
 
 ## Prequisite
 
-The current version of SDB only support Hive on Spark. Therefore, users need to configure Hive, HDFS and Spark at the server side.  To configure Hive on Spark, one can follow this [link](https://cwiki.apache.org/confluence/display/Hive/Hive+on+Spark%3A+Getting+Started).
+The current version of SDB can support Hive, SparkSQL and Ali ODPS. 
+We have tested SDB on the following system.
+* Hive 1.2.1 (other versions are not tested)
+* Spark 1.4.1 (other versions are not tested)
+* Hadoop 2.4/2.6 (other versions are not tested)
 
 SDB requires:
 * JDK 1.8
-* Hive 1.2.1 (other versions are not tested)
-* Spark 1.4.1 (other versions are not tested)
-* Hadoop 2.4 (other version are not tested)
 * Maven 3
 
 To build SDB from source, execute the following command,
@@ -38,7 +39,18 @@ All server related properties are specified by
 
     conf/sdb-server.xml
 
-For example, you need to specify the jdbc url of the server like this
+Since SDB is designed as a general proxy, you can choose many supported engines you want. For example, we can connect to a Hive server by specifying the following property.  
+    <property>
+        <name>sdb.server.type</name>
+        <value>hive</value>
+        <description>
+            The type of underlying database. The currently supported db
+are hive, odps.
+        </description>
+    </property>
+Since SparkSQL uses the same JDBC server as Hive, just specify hive when you are going to connect a SparkSQL server.
+
+Then, you need to specify the jdbc url of the server like this
 
     <property>
         <name>edu.hku.sdb.conf.jdbc.url</name>
@@ -49,12 +61,12 @@ Also the username, password, and database name
 
     <property>
         <name>edu.hku.sdb.conf.database.username</name>
-        <value>andy</value>
+        <value>username</value>
     </property>
 
     <property>
         <name>edu.hku.sdb.conf.database.password</name>
-        <value></value>
+        <value>pass</value>
     </property>
 
     <property>
