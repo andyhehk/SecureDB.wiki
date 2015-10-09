@@ -13,6 +13,7 @@ We have tested SDB on the following system.
 * Hive 1.2.1 (other versions are not tested)
 * Spark 1.4.1 (other versions are not tested)
 * Hadoop 2.4/2.6 (other versions are not tested)
+* Ali ODPS
 
 SDB requires:
 * JDK 1.8
