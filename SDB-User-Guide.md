@@ -9,7 +9,7 @@ In the current implementation, SDB is a proxy running at the client side, which 
 ## Prequisite
 
 The current version of SDB can support Hive, SparkSQL and Ali ODPS. 
-We have tested SDB on the following system.
+We have tested SDB on the following systems:
 * Hive 1.2.1 (other versions are not tested)
 * Spark 1.4.1 (other versions are not tested)
 * Hadoop 2.4/2.6 (other versions are not tested)
@@ -40,7 +40,7 @@ All server related properties are specified by
 
     conf/sdb-server.xml
 
-Since SDB is designed as a generic proxy, you can choose many supported engines you want. For example, we can connect to a Hive server by specifying the following property.  
+Since SDB is designed as a generic proxy, you can choose many supported servers you want. For example, you can connect to a Hive server by specifying the following property.  
 
     <property>
         <name>sdb.server.type</name>
@@ -50,33 +50,35 @@ Since SDB is designed as a generic proxy, you can choose many supported engines 
         </description>
     </property>
 
-Since SparkSQL uses the same JDBC server as Hive, just specify hive when you are going to connect a SparkSQL server.
+Since SparkSQL uses the same JDBC server as Hive, just specify hive when you are going to connect to a SparkSQL server.
 
 Then, you need to specify the jdbc url of the server like this
 
     <property>
-        <name>edu.hku.sdb.conf.jdbc.url</name>
+        <name>sdb.server.jdbc.url</name>
         <value>jdbc:hive2://andy-server:10000</value>
     </property>
 
 Also the username, password, and database name
 
     <property>
-        <name>edu.hku.sdb.conf.database.username</name>
+        <name>sdb.server.jdbc.username</name>
         <value>username</value>
     </property>
 
     <property>
-        <name>edu.hku.sdb.conf.database.password</name>
+        <name>sdb.server.jdbc.password</name>
         <value>pass</value>
     </property>
 
     <property>
-        <name>edu.hku.sdb.conf.database.name</name>
+        <name>sdb.server.jdbc.database</name>
         <value>default</value>
     </property>
 
-Besides, after you have built the project, you need to copy the sdb-udfs-hive*jar to the home directory of the server. The reason are that, (i) SDB needs to add it to the hiveserver2 when it starts, and (ii) hiveserver2 needs the jar is either in the same machine with it or in HDFS. In the future, we will make it more handy.   
+Besides, for the case of hive, you also need to specify "HDFS_URL" and "HDFS_USER_DIR" you will use in the file "conf/sdb-env.sh". 
+
+After you have built the project, you need to copy the sdb-udfs-hive*jar to the home directory of the server. Then, set the variable "SDB_SERVER_UDF_PATH" in "conf/sdb-env.sh" to this path. The reasons are: (i) SDB needs to add it to the hiveserver2 when it starts, and (ii) hiveserver2 needs the jar is either in the same machine with it or in HDFS. In the future, we will make it more handy.   
 
 ## Run SDB
 After finish all the setup above, you can now run the SDB proxy. Just run the following command in the root directory of SDB.
