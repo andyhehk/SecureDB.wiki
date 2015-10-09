@@ -78,7 +78,7 @@ Also the username, password, and database name
 
 Besides, for the case of hive, you also need to specify "HDFS_URL" and "HDFS_USER_DIR" you will use in the file "conf/sdb-env.sh". 
 
-After you have built the project, you need to copy the sdb-udfs-hive*jar to the home directory of the server. Then, set the variable "SDB_SERVER_UDF_PATH" in "conf/sdb-env.sh" to this path. The reasons are: (i) SDB needs to add it to the hiveserver2 when it starts, and (ii) hiveserver2 needs the jar is either in the same machine with it or in HDFS. In the future, we will make it more handy.   
+After you have built the project, you need to copy the sdb-udfs-hive*jar to the home directory of the server. Then, set the variable "SDB_SERVER_UDF_PATH" in "conf/sdb-env.sh" to this path. The reasons are: (i) SDB needs to add it to the hiveserver2 when it starts, and (ii) hiveserver2 needs the jar to be either in the same machine with it or in HDFS. In the future, we will make it more handy.   
 
 ## Run SDB
 After finish all the setup above, you can now run the SDB proxy. Just run the following command in the root directory of SDB.
