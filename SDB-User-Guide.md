@@ -40,7 +40,7 @@ All server related properties are specified by
 
     conf/sdb-server.xml
 
-Since SDB is designed as a general proxy, you can choose many supported engines you want. For example, we can connect to a Hive server by specifying the following property.  
+Since SDB is designed as a generic proxy, you can choose many supported engines you want. For example, we can connect to a Hive server by specifying the following property.  
     <property>
         <name>sdb.server.type</name>
         <value>hive</value>
