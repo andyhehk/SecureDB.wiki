@@ -41,6 +41,7 @@ All server related properties are specified by
     conf/sdb-server.xml
 
 Since SDB is designed as a generic proxy, you can choose many supported engines you want. For example, we can connect to a Hive server by specifying the following property.  
+
     <property>
         <name>sdb.server.type</name>
         <value>hive</value>
@@ -49,6 +50,7 @@ Since SDB is designed as a generic proxy, you can choose many supported engines 
 are hive, odps.
         </description>
     </property>
+
 Since SparkSQL uses the same JDBC server as Hive, just specify hive when you are going to connect a SparkSQL server.
 
 Then, you need to specify the jdbc url of the server like this
