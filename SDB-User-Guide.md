@@ -46,8 +46,7 @@ Since SDB is designed as a generic proxy, you can choose many supported engines 
         <name>sdb.server.type</name>
         <value>hive</value>
         <description>
-            The type of underlying database. The currently supported db
-are hive, odps.
+            The type of underlying database. The currently supported db are hive, odps.
         </description>
     </property>
 
