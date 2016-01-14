@@ -1,7 +1,7 @@
 In the current implementation, SDB is a proxy running at the client side, which is responsible for 
 * encrypting sensitive data;
 * uploading data to the service provider;
-* rewriting the original queries by substituting those operations involving sensitive columns for a set of UDFs provided by SDB;
+* rewriting the original queries by substituting a set of UDFs provided by SDB for those operations involving sensitive columns;
 * sending the rewritten query to the service provider;
 * retrieving the encrypted query result;
 * decrypting the encrypted result and returning it to users.     
@@ -76,7 +76,7 @@ Also the username, password, and database name
         <value>default</value>
     </property>
 
-Besides, for the case of hive, you also need to specify "HDFS_URL" and "HDFS_USER_DIR" you will use in the file "conf/sdb-env.sh". 
+Besides, for the case of hive, you also need to specify "HDFS_URL" and "HDFS_USER_DIR" that you will use in the file "conf/sdb-env.sh". 
 
 After you have built the project, you need to copy the sdb-udfs-hive*jar to the home directory of the server. Then, set the variable "SDB_SERVER_UDF_PATH" in "conf/sdb-env.sh" to this path. The reasons are: (i) SDB needs to add it to the hiveserver2 when it starts, and (ii) hiveserver2 needs the jar to be either in the same machine with it or in HDFS. In the future, we will make it more handy.   
 
